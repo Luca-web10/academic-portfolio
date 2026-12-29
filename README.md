@@ -1,27 +1,22 @@
-# HỒ SƠ THÀNH TÍCH CÁ NHÂN
+PERSONAL ACHIEVEMENT PORTFOLIO
+Full Name: Luc Nhat Thinh
 
-**Họ và tên:** Lục Nhất Thịnh
+School: Le Hong Phong High School for the Gifted
 
-**Trường:** THPT chuyên Lê Hồng Phong
+Class: 10CTIN2
 
-**Lớp:** 10CTIN2
+Introduction
+This personal portfolio is created to document and compile my academic journey, research, skill development, and achievements.
 
-## Giới thiệu
+It includes awards, certificates, personal projects, extracurricular activities, and research outputs accumulated throughout my studies.
 
-Đây là hồ sơ cá nhân được xây dựng nhằm lưu trữ và tổng hợp quá trình học tập, nghiên cứu, phát triển kỹ năng và các thành tích đã đạt được.
+Contents
+- Academic Achievements
+- Competitions and Awards
+- Certificates
+- Personal and Group Projects
+- Scientific Research
+- Extracurricular Activities
+- Skills
 
-Hồ sơ bao gồm các giải thưởng, chứng chỉ, dự án cá nhân, hoạt động ngoại khóa và những sản phẩm nghiên cứu trong quá trình học tập.
-
-## Danh mục
-
-- [Thành tích học tập](./Thanh-tich/Hoc-tap/)
-- [Cuộc thi và giải thưởng](./Thanh-tich/Cuoc-thi/)
-- [Chứng chỉ](./Chung-chi/)
-- [Dự án cá nhân và dự án nhóm](./Du-an/)
-- [Nghiên cứu khoa học](./Nghien-cuu-khoa-hoc/)
-- [Hoạt động ngoại khóa](./Hoat-dong-ngoai-khoa/)
-- [Kỹ năng](./Ky-nang/)
-
----
-
-*Hồ sơ được cập nhật thường xuyên nhằm ghi lại quá trình học tập và phát triển cá nhân.*
+This portfolio is regularly updated to record my learning journey and personal growth.
