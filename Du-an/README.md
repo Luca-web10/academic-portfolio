@@ -1,5 +1,4 @@
-# Dự án
+Projects
+Each project has its own dedicated folder to store proposals/documentation, designs, images, videos, source code, and testing results.
 
-Mỗi dự án có thư mục riêng để lưu thuyết minh, thiết kế, hình ảnh, video, mã nguồn và kết quả thử nghiệm.
-
-Khi hoàn thiện từng trang dự án, hãy bổ sung: thời gian, mục tiêu, vấn đề cần giải quyết, vai trò cá nhân, công nghệ sử dụng, quá trình thực hiện, kết quả đã kiểm chứng và hướng phát triển.
+When completing each project page, include: timeline, objectives, problem statement, personal role, technologies used, implementation process, verified results, and future development.
