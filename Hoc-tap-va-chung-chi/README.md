@@ -1,5 +1,4 @@
-# Học tập và chứng chỉ
+Academics and Certificates
+Includes the Grade 9 Semester 1 transcript, EMG materials, TEKY documents, and the IoT/Arduino curriculum framework.
 
-Gồm bảng điểm học kỳ 1 lớp 9, tư liệu EMG, tài liệu TEKY và khung chương trình IoT/Arduino.
-
-Lưu ý: khung chương trình học không tự động chứng minh đã hoàn thành khóa học hoặc được cấp chứng chỉ. Chỉ ghi là chứng chỉ khi có giấy chứng nhận tương ứng.
+Note: A curriculum framework does not automatically prove course completion or certification. Only list an item as a certificate when the corresponding official certificate is provided.
