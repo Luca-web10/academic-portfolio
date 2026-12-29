@@ -1,5 +1,4 @@
-# Thành tích và cuộc thi
+Achievements and Competitions
+This folder stores images/materials with filenames suggesting links to HSG, HICIO, HKICO, THT 2026, and ROBOG.
 
-Thư mục này lưu hình ảnh/tư liệu có tên tệp gợi ý liên quan đến HSG, HICIO, HKICO, THT 2026 và ROBOG.
-
-**Cần bổ sung trước khi dùng trong hồ sơ du học:** tên cuộc thi chính thức, năm tham gia, đơn vị tổ chức, hạng giải/kết quả, cấp độ (trường/quận/thành phố/quốc gia/quốc tế) và vai trò cá nhân. Không suy đoán hạng giải chỉ từ tên tệp hoặc hình ảnh chưa kiểm tra.
+To be added before using in a study abroad application: official competition name, year of participation, organizer, award/result, level (school/district/city/national/international), and personal role. Do not assume or infer the award/ranking solely from filenames or unverified images.
