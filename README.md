@@ -1,9 +1,8 @@
-PERSONAL ACHIEVEMENT PORTFOLIO
-Full Name: Luc Nhat Thinh
+**PERSONAL ACHIEVEMENT PORTFOLIO
+Full Name: Luc Nhat Thinh**
 
-School: Le Hong Phong High School for the Gifted
-
-Class: 10CTIN2
+**School: Le Hong Phong High School for the Gifted
+Class: 10CTIN2**
 
 Introduction
 This personal portfolio is created to document and compile my academic journey, research, skill development, and achievements.
