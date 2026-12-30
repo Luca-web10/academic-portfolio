@@ -44,6 +44,25 @@ A team robotics project developed for RoboG 2024, focusing on automated sorting 
 
 **[View Project Evidence](./Evidence/ROBOG/)**
 
+### 4. VFARM – AI-Powered Smart Agriculture Rover
+
+A collaborative engineering project focused on developing an intelligent agricultural robot using Artificial Intelligence (AI) and the Internet of Things (IoT).
+
+The system integrates an ESP32-S3, Raspberry Pi, cameras, and environmental sensors to support automated crop monitoring and inspection.
+
+**Key Features:**
+- Autonomous inspection based on predefined schedules and routes.
+- Follow-Me mode for user tracking.
+- AI-assisted crop monitoring and image analysis.
+- Environmental data collection and transmission.
+- Inspection history and reporting.
+
+**Technologies:** ESP32-S3, Raspberry Pi, Python, C++, Artificial Intelligence, Computer Vision, IoT.
+
+**My Collaborator:** Tran Le Nam Khanh
+
+**[View VFARM Repository](https://github.com/Luca-web10/Xe-VFarm)**
+
 ## Learning & Development
 
 - **IoT & Arduino:** Learning embedded systems, electronics, sensors, and microcontroller programming.
