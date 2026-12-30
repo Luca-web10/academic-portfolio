@@ -27,13 +27,22 @@ My goal is to explore technology through practical projects, problem-solving, an
 ## Engineering & Technology Projects
 
 ### 1. Smart Urban Sensor Pole
+
 An engineering project exploring smart urban infrastructure through sensor-based monitoring and intelligent street lighting.
 
+**[View Project Evidence](./Evidence/SMART%20URBAN%20SENSOR%20POLE/)**
+
 ### 2. Personal Robotic Arm
+
 A personal robotics project focused on robotic arm design, embedded systems, servo control, and human-tracking concepts.
 
+**[View Project Evidence](./Evidence/ROBOTIC%20ARM/)**
+
 ### 3. RoboG 2024 – Automated Sorting Factory
+
 A team robotics project developed for RoboG 2024, focusing on automated sorting mechanisms and engineering design.
+
+**[View Project Evidence](./Evidence/ROBOG/)**
 
 ## Learning & Development
 
